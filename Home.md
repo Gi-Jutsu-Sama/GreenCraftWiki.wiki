@@ -1,11 +1,5 @@
 # Green Craft Wiki
-
-
-
-![Green Craft][1]
-  [1]: https://i.loli.net/2018/06/27/5b33635af2ff2.png
-  
-
+![Green Craft](https://i.loli.net/2018/06/27/5b33635af2ff2.png)
 ==
 
 导言
