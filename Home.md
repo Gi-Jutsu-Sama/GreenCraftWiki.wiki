@@ -17,7 +17,7 @@ Green Craft 是一台拥有多种玩法的 *Minecraft*  线上服务器。
  - [服务器守则](https://github.com/Gi-Jutsu-Sama/GreenCraftWiki/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%AE%88%E5%88%99)
  - 基础教程
  - 进阶教程
- - 常见问题&FAQ
+ - 常见问题
 
 **其他**
 --
